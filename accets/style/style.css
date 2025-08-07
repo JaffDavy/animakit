@@ -1,3 +1,77 @@
-h2 {
-    color: blue;
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+#banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), #000000),
+    url(../images/hangingspidy.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+div h1 {
+  font-size: 3rem;
+}
+
+span {
+  color: #548be3;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav ul {
+  display: flex;
+  gap: 3rem;
+  padding: 1rem;
+}
+
+.nav ul li {
+  font-size: 1.5rem;
+  list-style: none;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.button {
+  background: none;
+  font-size: 1.5rem;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  height: 3.7rem;
+  width: 18rem;
+  cursor: pointer;
+}
+
+header li {
+  list-style: none;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin-top: 10rem;
+    margin-left: 2rem;
+    gap: 1rem;
+}
+
+.intro h1 {
+    font-size: 4rem;
 }
